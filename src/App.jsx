@@ -1,12 +1,8 @@
 
-import Saludo from './components/saludo.jsx';
-function App() {
-  return (
-    <main>
-      <Saludo />
-    </main>
-  );
-}
+<TarjetaCurso
+  nombre="React desde cero"   // string
+  horas={40}                  // número
+  gratis={true}               // booleano
+  temas={['JSX', 'Props']}    // arreglo
+/>
 
-
-export default App;

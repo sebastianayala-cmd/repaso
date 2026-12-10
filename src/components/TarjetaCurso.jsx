@@ -1,6 +1,9 @@
-const TarjetaCurso = () => {
+function TarjetaCurso({ nombre, horas, gratis, temas }) {
   return (
-    <div>TarjetaCurso</div>
+    <article className="tarjeta">
+      <h3>{nombre}</h3>
+      <p>{horas} horas · {temas.length} temas</p>
+      {gratis && <span className="badge ok">Gratis</span>}
+    </article>
   );
-};
-export default TarjetaCurso;
+}
